@@ -8,6 +8,7 @@ datasource db {
   provider = "mysql"
 }
 
+
 // ADMIN
 model Admin {
   id           Int      @id @default(autoincrement())
