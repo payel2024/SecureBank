@@ -1,0 +1,18 @@
+ALTER TABLE `TrustedDevice`
+  ADD COLUMN `deviceType` VARCHAR(191) NULL,
+  ADD COLUMN `browserVersion` VARCHAR(191) NULL,
+  ADD COLUMN `screenResolution` VARCHAR(191) NULL,
+  ADD COLUMN `language` VARCHAR(191) NULL,
+  ADD COLUMN `timezone` VARCHAR(191) NULL,
+  ADD COLUMN `userAgent` TEXT NULL,
+  ADD COLUMN `ipCountry` VARCHAR(191) NULL,
+  ADD COLUMN `ipRegion` VARCHAR(191) NULL,
+  ADD COLUMN `ipCity` VARCHAR(191) NULL,
+  ADD COLUMN `ipIsp` VARCHAR(191) NULL,
+  ADD COLUMN `ipLatitude` DOUBLE NULL,
+  ADD COLUMN `ipLongitude` DOUBLE NULL,
+  ADD COLUMN `gpsLatitude` DOUBLE NULL,
+  ADD COLUMN `gpsLongitude` DOUBLE NULL,
+  ADD COLUMN `gpsAccuracy` DOUBLE NULL,
+  ADD COLUMN `gpsPermissionStatus` VARCHAR(191) NULL,
+  ADD COLUMN `gpsCollectedAt` DATETIME(3) NULL;

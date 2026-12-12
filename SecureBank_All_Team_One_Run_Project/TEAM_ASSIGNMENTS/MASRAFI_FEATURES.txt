@@ -1,0 +1,17 @@
+SECUREBANK - MASRAFI FEATURE ASSIGNMENT
+================================================
+
+Responsible person: Masrafi
+
+Assigned features:
+1. Registration
+2. Login
+3. Money Transfer
+4. Transaction Verification
+5. Security Alerts
+
+IMPORTANT:
+- This file identifies your assigned responsibilities only.
+- The full SecureBank application remains a shared project.
+- Do not replace the whole project with this assignment document.
+- Coordinate API, database, and UI integration with the other members.

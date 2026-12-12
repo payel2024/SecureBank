@@ -1,0 +1,16 @@
+SECUREBANK - PAYEL FEATURE ASSIGNMENT
+================================================
+
+Responsible person: Payel
+
+Assigned features:
+1. Two-Factor Authentication (2FA)
+2. Suspicious Transaction Detection
+3. Admin Dashboard
+4. Security Reports
+
+IMPORTANT:
+- This file identifies your assigned responsibilities only.
+- The full SecureBank application remains a shared project.
+- Do not replace the whole project with this assignment document.
+- Coordinate API, database, and UI integration with the other members.
